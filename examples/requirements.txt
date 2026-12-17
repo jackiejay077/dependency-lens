@@ -1,0 +1,5 @@
+# Example application dependencies
+httpx==0.27.2
+rich>=13
+pendulum
+pydantic==2.*
